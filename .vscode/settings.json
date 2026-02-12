@@ -1,0 +1,9 @@
+{
+    "appService.zipIgnorePattern": [
+        "node_modules{,/**}",
+        ".vscode{,/**}"
+    ],
+    "appService.defaultWebAppToDeploy": "/subscriptions/294fc8e5-3491-4a9e-8db3-78b02fd829e3/resourceGroups/nodeexpresssonith00_group/providers/Microsoft.Web/sites/nodeexpresssonith00",
+    "appService.deploySubpath": "dist",
+    "appService.showBuildDuringDeployPrompt": false
+}
